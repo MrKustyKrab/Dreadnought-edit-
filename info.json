@@ -1,9 +1,9 @@
 {
   "name": "Dreadnought-Rework",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "title": "Dreadnought Rework",
   "author": "krustyPl",
   "factorio_version": "2.1",
-  "dependencies": ["base >= 2.1","kj_vehicles >= 2.2.1", "kj_40kdreadnought >= 2.1.0", "? space-age"],
+  "dependencies": ["base >= 2.1","kj_vehicles >= 2.2.1", "kj_fuel >= 2.1.0", "kj_40kdreadnought >= 2.1.0", "? space-age"],
   "description": "A mod that changes balance of a mod 'Dreadnought', I don't feel like making a description for this so just know it's made for my friends"
 }
