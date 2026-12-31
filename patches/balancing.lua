@@ -38,10 +38,10 @@ dread.resistances = {
 local canonen = data.raw["projectile"]["kj_dreadnought"]
 local canonen_exp = canonen.final_action.action_delivery.target_effects[2].action
 
-canonen.piercing_damage = 300
+canonen.piercing_damage = 350
 canonen.action.action_delivery.target_effects[1].damage = {amount = 300 , type = "physical"}
-canonen_exp.radius = 6
-canonen_exp.action_delivery.target_effects[1].damage = {amount = 700, type = "explosion"}
+canonen_exp.radius = 7
+canonen_exp.action_delivery.target_effects[1].damage = {amount = 1000, type = "explosion"}
 
 local bolter = data.raw["projectile"]["kj_bolt_projectile"]
 local bolter_exp = bolter.final_action.action_delivery.target_effects[2].action
@@ -57,3 +57,4 @@ local gastank_recipe = data.raw["recipe"]["kj_gasbarrel"]
 
 gastank.fuel_value = "180MJ"
 gastank_recipe.ingredients[1].amount = 150
+gastank_recipe.energy_required = 12.5
